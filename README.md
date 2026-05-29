@@ -7,7 +7,7 @@
 把想用的 skill 目录复制（或软链）到 `~/.claude/skills/` 下即可：
 
 ```bash
-git clone https://github.com/<your-username>/claude-skills.git
+git clone https://github.com/anluofree00-eng/claude-skills.git
 ln -s "$(pwd)/claude-skills/learn-repo" ~/.claude/skills/learn-repo
 ```
 
